@@ -27,7 +27,7 @@ except jwt.ExpiredSignatureError:
 except jwt.InvalidTokenError:
     print("Error: Clave incorrecta o token inválido\n")
 
-print(">>> Esperando 12 segundos para que el token expire...")
+print("Esperando 12 segundos para que el token expire")
 time.sleep(12)
 
 print("\nValidación después de expirar")
